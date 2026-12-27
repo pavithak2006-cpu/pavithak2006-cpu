@@ -59,7 +59,7 @@
   <a href="https://leetcode.com/u/pavitha-124/">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
   </a>
-  <a href="https://zippy-babka-efb84f.netlify.app">
+  <a href="https://agent-6b311b7f45bee879ef971f--zippy-babka-efb84f.netlify.app/#education">
     <img src="https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
   </a>
 </p>
