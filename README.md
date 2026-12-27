@@ -53,39 +53,6 @@
 
 To enhance my programming knowledge, develop my technical skills, and contribute to innovative software development projects.
 
----
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=pavithak2006&show_icons=true&theme=tokyonight&hide_border=true"
-       height="180" width="49%" />
-
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pavithak2006&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
-       height="180" width="49%" />
-</p>
-
-## 🔥 GitHub Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=pavithak2006&theme=tokyonight&hide_border=true"
-       width="70%" />
-</p>
-
-
-🔥 GitHub Contribution Streak
-
-<p align="center">
-<img
-src="https://streak-stats.demolab.com?user=pavitha-124&theme=tokyonight&hide_border=true&card_width=700"
-width="90%"
-/>
-</p>
-
-## 🔥 GitHub Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=pavithak2006-cpu&theme=tokyonight" />
-</p>
 
 
 ### ⭐ Thank you for visiting my profile!
