@@ -37,13 +37,13 @@ Welcome to my GitHub profile! I'm Pavitha, an Information Technology student at 
 - NPTEL – Climate Risk, Adaptation and Sustainable Development
 
 ---
-
 ## 🌐 Connect With Me
 
-- 💻 GitHub: https://github.com/pavithak2006-cpu
-- 🌍 Portfolio: https://zippy-babka-efb84f.netlify.app
-
----
+- 💻 GitHub: [https://github.com/pavithak2006-cpu](https://github.com/pavithak2006-cpu)
+- 💼 LinkedIn: [www\.linkedin.com/in/pavitha-k-95810a32b]
+- 🧩 LeetCode: [[https://leetcode.com/u/pavitha-124/](https://leetcode.com/u/pavitha-124/)]
+- 🌍 Portfolio: [https://zippy-babka-efb84f.netlify.app](https://zippy-babka-efb84f.netlify.app)
+- ---
 
 ## 🎯 Career Objective
 
