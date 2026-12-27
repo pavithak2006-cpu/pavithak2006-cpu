@@ -61,7 +61,7 @@ To enhance my programming knowledge, develop my technical skills, and contribute
   <img src="https://github-readme-stats.vercel.app/api?username=pavithak2006-cpu&show_icons=true&theme=tokyonight" height="180" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pavithak2006-cpu&layout=compact&theme=tokyonight" height="180" />
 </p>
----
+
 
 ## 🔥 GitHub Contribution Streak
 
