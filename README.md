@@ -55,13 +55,29 @@ To enhance my programming knowledge, develop my technical skills, and contribute
 
 ---
 
-## 📊 GitHub Statistics
+📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=pavithak2006-cpu&show_icons=true&theme=tokyonight" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pavithak2006-cpu&layout=compact&theme=tokyonight" height="180" />
+<img
+src="https://github-readme-stats.vercel.app/api?username=pavitha-124&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github"
+height="190"
+width="49%"
+/>
+<img
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=pavitha-124&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
+height="190"
+width="49%"
+/>
 </p>
 
+🔥 GitHub Contribution Streak
+
+<p align="center">
+<img
+src="https://streak-stats.demolab.com?user=pavitha-124&theme=tokyonight&hide_border=true&card_width=700"
+width="90%"
+/>
+</p>
 
 ## 🔥 GitHub Contribution Streak
 
