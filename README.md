@@ -1,10 +1,12 @@
-# 👋 Hi, I'm Pavitha K
 
-### 🎓 B.Tech Information Technology Student | Aspiring Software Developer
+<h1 align="center">Hi 👋, I'm Pavitha K</h1>
 
-Welcome to my GitHub profile! I'm Pavitha, an Information Technology student at **Nandha Engineering College**, passionate about programming, technology, and continuous learning.
+<h3 align="center">Aspiring Software Developer | B.Tech IT Student</h3>
 
----
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Passionate+about+Programming;Learning+C%2C+Python+%26+Java" alt="Typing SVG" />
+</p>
+
 
 ## 👩‍💻 About Me
 
